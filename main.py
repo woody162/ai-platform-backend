@@ -14,9 +14,7 @@ app = FastAPI()
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173",
-                   "https://ai-platform-frontend-xy77.vercel.app/",
-                   "ai-platform-frontend-xy77-nruxurkbo-stands-projects.vercel.app/"], 
+    allow_origins=["*"], 
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
